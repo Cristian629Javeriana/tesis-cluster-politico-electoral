@@ -1,0 +1,7 @@
+.Rproj.user/
+.Rhistory
+.RData
+00_setup/library/
+**/output/
+01_import_data/input/
+99_archive/
