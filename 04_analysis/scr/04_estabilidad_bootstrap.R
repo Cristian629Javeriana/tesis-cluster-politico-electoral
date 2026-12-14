@@ -22,6 +22,14 @@ if (!file.exists(rdata_terr) || !file.exists(rdata_sen)) stop("Faltan los objeto
 env_terr <- new.env(); load(rdata_terr, envir = env_terr)
 env_sen  <- new.env(); load(rdata_sen,  envir = env_sen)
 
+kmeans_cbi_tesis <- function(data, k) {
+  km <- tryCatch(
+    kmeans(data, centers = k, nstart = 50),
+    error = function(e) kmeans(data, centers = k, nstart = 50, iter.max = 100, algorithm = "Lloyd")
+  )
+  list(result = km, nc = k, clusterlist = lapply(seq_len(k), function(i) km$cluster == i), partition = km$cluster, clustermethod = "kmeans")
+}
+
 estabilidad_modelo <- function(res, flujo, modelo) {
   scores <- as.matrix(res$scores)
   km_df  <- res$km_df
@@ -29,7 +37,7 @@ estabilidad_modelo <- function(res, flujo, modelo) {
 
   cb <- fpc::clusterboot(
     scores, B = B_boot, bootmethod = "boot",
-    clustermethod = fpc::kmeansCBI, k = k, runs = 50,
+    clustermethod = kmeans_cbi_tesis, k = k,
     seed = semilla, count = FALSE, showplots = FALSE
   )
 

@@ -47,6 +47,8 @@ set.seed(123)
 hhi_minimo <- 0.25
 umbral_varianza_pca <- 0.80
 semilla_modelos <- 123
+n_boot_k <- 100
+umbral_jaccard_k <- 0.60
 
 # Las tablas y los objetos del modelo se guardan; las gráficas se generan en 05_descriptive.
 guardar_resultados <- TRUE
@@ -289,9 +291,12 @@ ganadores_alcaldia <- base_total |>
 
 ganadores_gobernacion <- base_total |>
   filter(tipo_cargo == "gobernacion") |>
+  group_by(cod_dpto, fecha_eleccion, primer_apellido, segundo_apellido, nombres) |>
+  summarise(votos = sum(votos, na.rm = TRUE), codigo_partido = first(codigo_partido), .groups = "drop") |>
   group_by(cod_dpto, fecha_eleccion) |>
   slice_max(order_by = votos, n = 1, with_ties = FALSE) |>
-  ungroup()
+  ungroup() |>
+  mutate(tipo_cargo = "gobernacion")
 
 ganadores_camara <- base_total |>
   filter(tipo_cargo == "camara", curules == 1) |>
@@ -401,12 +406,18 @@ votos_municipio <- base_total |>
     .groups = "drop"
   )
 
-ganadores_con_mpio <- ganadores_final |>
-  distinct(primer_apellido, fecha_eleccion, tipo_cargo, codigo_partido) |>
-  inner_join(
-    votos_municipio,
-    by = c("primer_apellido", "fecha_eleccion", "tipo_cargo")
-  )
+ganadores_con_mpio <- bind_rows(
+  ganadores_final |>
+    filter(tipo_cargo == "alcaldia") |>
+    group_by(primer_apellido, fecha_eleccion, tipo_cargo, cod_mpio) |>
+    summarise(codigo_partido = first(codigo_partido), .groups = "drop") |>
+    inner_join(votos_municipio, by = c("primer_apellido", "fecha_eleccion", "tipo_cargo", "cod_mpio")),
+  ganadores_final |>
+    filter(tipo_cargo != "alcaldia") |>
+    group_by(primer_apellido, fecha_eleccion, tipo_cargo, cod_dpto) |>
+    summarise(codigo_partido = first(codigo_partido), .groups = "drop") |>
+    inner_join(votos_municipio, by = c("primer_apellido", "fecha_eleccion", "tipo_cargo", "cod_dpto"))
+)
 
 cat("Filas en ganadores_con_mpio:", nrow(ganadores_con_mpio), "\n")
 cat("Apellidos en ganadores_con_mpio:", n_distinct(ganadores_con_mpio$primer_apellido), "\n")
@@ -935,6 +946,53 @@ seleccionar_k_recomendado <- function(tabla_k) {
   base_rank$k[1]
 }
 
+seleccionar_k_recomendado <- function(tabla_k) {
+  base <- tabla_k[!is.na(tabla_k$silueta_promedio) & !is.na(tabla_k$davies_bouldin), , drop = FALSE]
+  if (nrow(base) == 0) return(NA_integer_)
+  admisibles <- base[!is.na(base$min_cluster) & base$min_cluster >= 3, , drop = FALSE]
+  if (nrow(admisibles) == 0) admisibles <- base
+  empatados <- admisibles[admisibles$silueta_promedio >= max(admisibles$silueta_promedio) - 0.02, , drop = FALSE]
+  as.integer(empatados$k[order(empatados$davies_bouldin, -empatados$silueta_promedio)][1])
+}
+
+kmeans_cbi_tesis <- function(data, k) {
+  km <- tryCatch(
+    kmeans(data, centers = k, nstart = 50),
+    error = function(e) kmeans(data, centers = k, nstart = 50, iter.max = 100, algorithm = "Lloyd")
+  )
+  list(result = km, nc = k, clusterlist = lapply(seq_len(k), function(i) km$cluster == i), partition = km$cluster, clustermethod = "kmeans")
+}
+
+estabilidad_por_k <- function(scores, k_candidatos) {
+  purrr::map_dfr(k_candidatos, function(k) {
+    cb <- tryCatch(
+      fpc::clusterboot(
+        as.matrix(scores), B = n_boot_k, bootmethod = "boot",
+        clustermethod = kmeans_cbi_tesis, k = k,
+        seed = semilla_modelos, count = FALSE, showplots = FALSE
+      ),
+      error = function(e) NULL
+    )
+    if (is.null(cb)) {
+      return(tibble::tibble(k = k, jaccard_min_fuera_nucleo = NA_real_, n_clusters_inestables = NA_integer_, admisible_estabilidad = FALSE))
+    }
+    tam <- tabulate(cb$partition, cb$nc)
+    jac <- cb$bootmean[-which.max(tam)]
+    tibble::tibble(
+      k = k,
+      jaccard_min_fuera_nucleo = round(min(jac, na.rm = TRUE), 3),
+      n_clusters_inestables = sum(is.na(jac) | jac < umbral_jaccard_k),
+      admisible_estabilidad = all(!is.na(jac) & jac >= umbral_jaccard_k)
+    )
+  })
+}
+
+seleccionar_k_estabilidad <- function(tabla_k) {
+  admisibles <- tabla_k$k[!is.na(tabla_k$admisible_estabilidad) & tabla_k$admisible_estabilidad]
+  if (length(admisibles) == 0) return(as.integer(min(tabla_k$k)))
+  as.integer(max(admisibles))
+}
+
 clasificar_fortaleza_validacion <- function(kmo, k_gap_1se, kw_hhi_p, kw_prop_p, min_cluster) {
   case_when(
     !is.na(kmo) && kmo < 0.60 ~ "Cautela: KMO bajo",
@@ -961,40 +1019,45 @@ config_regiones <- list(
   caribe = list(
     filtro = "caribe",
     titulo = "Región Caribe",
-    k_candidatos = 2:6,
+    k_candidatos = 2:8,
     k_final = 4
   ),
   antioquia = list(
     filtro = "antioquia_eje_cafetero",
     titulo = "Región Antioquia-Eje Cafetero",
-    k_candidatos = 2:4,
+    k_candidatos = 2:8,
     k_final = 2
   ),
   andina = list(
     filtro = "andina_centro",
     titulo = "Región Andina Centro",
-    k_candidatos = 2:4,
+    k_candidatos = 2:8,
     k_final = 4
   ),
   pacifico = list(
     filtro = "pacifico",
     titulo = "Región Pacífico",
-    k_candidatos = 2:6,
+    k_candidatos = 2:8,
     k_final = 4
   ),
   llanos = list(
     filtro = "llanos",
     titulo = "Región Llanos",
-    k_candidatos = 2:5,
+    k_candidatos = 2:8,
     k_final = 2
   ),
   amazonia = list(
     filtro = "amazonia",
     titulo = "Región Amazonía",
-    k_candidatos = 2:6,
+    k_candidatos = 2:8,
     k_final = 2
   )
 )
+
+config_regiones <- lapply(config_regiones, function(cfg) {
+  cfg$k_final <- NA_integer_
+  cfg
+})
 
 # ------------------------------------------------------------
 # >>> CRISP-DM | FASE 4 — MODELING + FASE 5 — EVALUATION (fusionadas)  (Tesis Cap. 4 §4.2-4.4 / Cap. 5 §5.1-5.3)
@@ -1164,7 +1227,11 @@ for (nom_region in names(config_regiones)) {
   tabla_k <- purrr::map_dfr(k_candidatos, ~ evaluar_kmeans(scores, .x)) |>
     mutate(region = nom_region, .before = 1)
 
-  k_recomendado_auto <- seleccionar_k_recomendado(tabla_k)
+  tabla_k <- tabla_k |>
+    dplyr::left_join(estabilidad_por_k(scores, k_candidatos), by = "k")
+  k_recomendado_auto <- seleccionar_k_estabilidad(tabla_k)
+  print(tabla_k[, c("k", "silueta_promedio", "min_cluster", "jaccard_min_fuera_nucleo", "n_clusters_inestables", "admisible_estabilidad")])
+  cfg$k_final <- NA_integer_
   k_final <- if (!is.null(cfg$k_final) && !is.na(cfg$k_final)) cfg$k_final else k_recomendado_auto
 
   cat("k recomendado automático:", k_recomendado_auto, "\n")
@@ -1598,7 +1665,7 @@ trazabilidad_territorial[, `:=`(diferencia_filas=filas_entrada-filas_salida, scr
 data.table::fwrite(trazabilidad_territorial, "03_model/output/01_analisis_territorial_final_depurado/trazabilidad.csv", bom=TRUE)
 save(
   guardar_resultados, hhi_minimo, semilla_modelos, resultados_regionales, config_regiones,
-  perfil_clusters_regionales, ganadores_matriz_regional, ganadores_final, concentracion_apellidos,
+  perfil_clusters_regionales, ganadores_matriz_regional, ganadores_final, ganadores_con_mpio, concentracion_apellidos,
   apellidos_multicargo, apellidos_analisis, resumen_cargos_multicargo, tabla_repeticion_ganadores,
   niveles_periodo, catalogo_dptos, base_total, apellidos_clusters_regionales,
   file = "03_model/output/01_analisis_territorial_final_depurado/objetos_descriptivos.RData"

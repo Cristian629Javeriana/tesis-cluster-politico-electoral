@@ -5,3 +5,5 @@
 **/output/
 01_import_data/input/
 99_archive/
+log/
+Rplots.pdf

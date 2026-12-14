@@ -690,9 +690,9 @@ asamblea_base[
   ,
   `:=`(
     es_total = PAR == 0L | grepl("CANDIDATOS TOTALES", PARNOMBRE, ignore.case = TRUE),
-    es_blanco = CAN == 996L | grepl("BLANCO", CANNOMBRE, ignore.case = TRUE),
-    es_nulo = CAN == 997L | grepl("NUL", CANNOMBRE, ignore.case = TRUE),
-    es_no_marcado = CAN == 998L | grepl("NO MARCAD", CANNOMBRE, ignore.case = TRUE)
+    es_blanco = CAN == 996L | grepl("^VOTOS? EN BLANCO$", CANNOMBRE, ignore.case = TRUE),
+    es_nulo = CAN == 997L | grepl("^VOTOS? NULOS?$", CANNOMBRE, ignore.case = TRUE),
+    es_no_marcado = CAN == 998L | grepl("^(VOTOS?|TARJETAS?) NO MARCAD", CANNOMBRE, ignore.case = TRUE)
   )
 ]
 

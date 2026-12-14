@@ -66,18 +66,7 @@ ari_manual <- function(a, b) {
   (sc - esperado) / (maximo - esperado)
 }
 
-# --- Reconstrucción de ganadores_con_mpio (igual que en 03_model) ---
-votos_municipio <- env$base_total |>
-  filter(votos > 0, !is.na(cod_mpio), !is.na(primer_apellido)) |>
-  group_by(primer_apellido, fecha_eleccion, tipo_cargo, cod_dpto, cod_mpio) |>
-  summarise(votos = sum(votos, na.rm = TRUE),
-            votos_total_mpio = first(votos_total_mpio),
-            prop_votacion = sum(votos, na.rm = TRUE) / first(votos_total_mpio),
-            .groups = "drop")
-
-ganadores_con_mpio <- env$ganadores_final |>
-  distinct(primer_apellido, fecha_eleccion, tipo_cargo, codigo_partido) |>
-  inner_join(votos_municipio, by = c("primer_apellido", "fecha_eleccion", "tipo_cargo"))
+ganadores_con_mpio <- env$ganadores_con_mpio
 
 catalogo_regiones <- tibble::tibble(
   cod_dpto = c(8, 13, 20, 23, 44, 47, 70, 88, 5, 17, 63, 66, 11, 25, 15, 68, 54, 73, 41,
@@ -98,7 +87,7 @@ for (u in umbrales) {
     mutate(region = coalesce(region, "otros")) |>
     filter(region != "otros")
 
-  for (r in regiones_sens) {
+  for (r in names(config_regiones)) {
     cfg <- config_regiones[[r]]
     cat("Umbral", u, "- región", r, "\n")
     mat <- construir_matriz_apellido_mpio(gmr |> filter(region == cfg$filtro))
@@ -110,7 +99,7 @@ for (u in umbrales) {
     scores <- as.matrix(pca_obj$pca$x[, 1:n_comp, drop = FALSE])
 
     set.seed(semilla_modelos)
-    km <- kmeans(scores, centers = cfg$k_final, nstart = 50)
+    km <- kmeans(scores, centers = length(unique(env$resultados_regionales[[r]]$km_obj$cluster)), nstart = 50)
     sil <- mean(cluster::silhouette(km$cluster, dist(scores))[, 3])
     km_u <- tibble::tibble(primer_apellido = rownames(mat), cluster = as.integer(km$cluster))
     pertenencia <- bind_rows(pertenencia, km_u |> mutate(umbral = u, region = r, .before = 1))
@@ -127,7 +116,7 @@ for (u in umbrales) {
                       km_u$cluster[match(comunes, km_u$primer_apellido)])
 
     resumen <- bind_rows(resumen, tibble::tibble(
-      umbral = u, region = r, k = cfg$k_final, n_apellidos = nrow(mat), n_comp_usados = n_comp,
+      umbral = u, region = r, k = length(unique(env$resultados_regionales[[r]]$km_obj$cluster)), n_apellidos = nrow(mat), n_comp_usados = n_comp,
       silueta = round(sil, 3), tamanos = paste(sort(as.integer(tam), decreasing = TRUE), collapse = "/"),
       ari_vs_original_apellidos_comunes = round(ari, 3),
       clusters_pequenos = paste(paste0("{", peq$ap, "}"), collapse = " ; ")

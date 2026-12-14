@@ -7,6 +7,7 @@ source("00_packages.R")
 #============================#
 salida <- "06_main/output/01_pipeline"
 dir.create(salida,recursive=TRUE,showWarnings=FALSE)
+dir.create("log",showWarnings=FALSE)
 if(.Platform$OS.type=="windows") Sys.setenv(LC_ALL="Spanish_Colombia.utf8", LC_CTYPE="Spanish_Colombia.utf8")
 fecha_corrida <- format(Sys.time(),"%Y-%m-%d %H:%M:%S %Z")
 #============================#
@@ -30,13 +31,16 @@ scripts <- c(
   "03_model/scr/01_analisis_territorial_final_depurado.R",
   "03_model/scr/02_senado_final_depurado_validacion.R",
   "03_model/scr/03_presidencia_final_depurado_validacion.R",
+  "03_model/scr/04_piloto_individuo.R",
+  "03_model/scr/05_piloto_partido.R",
   "04_analysis/scr/01_cruce_multicargo_senado_territorial.R",
   "04_analysis/scr/02_consolidar_tablero.R",
   "04_analysis/scr/03_auditar_trazabilidad.R",
   "05_descriptive/scr/01_analisis_territorial_final_depurado.R",
   "05_descriptive/scr/02_senado_final_depurado_validacion.R",
   "05_descriptive/scr/03_presidencia_final_depurado_validacion.R",
-  "05_descriptive/scr/04_cruce_multicargo_senado_territorial.R"
+  "05_descriptive/scr/04_cruce_multicargo_senado_territorial.R",
+  "05_descriptive/scr/05_competencia_normalizada.R"
 )
 estado <- data.table(orden=seq_along(scripts),script=scripts,corrida=fecha_corrida,estado="PENDIENTE",codigo=NA_integer_,segundos=NA_real_)
 fwrite(estado,file.path(salida,"estado.csv"),bom=TRUE)

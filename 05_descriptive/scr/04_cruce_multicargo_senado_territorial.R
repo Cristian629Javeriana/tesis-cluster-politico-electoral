@@ -40,12 +40,18 @@ guardar_tabla <- function(objeto_tabla, nombre_archivo) {
 
 
 # Origen: 04_analysis/scr/01_cruce_multicargo_senado_territorial.R, líneas 70-83 del respaldo previo.
+sin_textos_figura <- function(p) {
+  if (inherits(p, "patchwork")) return((p + patchwork::plot_annotation(title = NULL, subtitle = NULL, caption = NULL)) & ggplot2::labs(title = NULL, subtitle = NULL, caption = NULL))
+  if (inherits(p, "ggplot")) return(p + ggplot2::labs(title = NULL, subtitle = NULL, caption = NULL))
+  p
+}
+
 guardar_plot <- function(plot_obj, nombre_archivo, ancho = 10, alto = 7) {
   if (guardar_graficas) {
     tryCatch({
       ggplot2::ggsave(
         filename = file.path(carpeta_resultados, nombre_archivo),
-        plot = plot_obj, width = ancho, height = alto, dpi = 300, bg = "white"
+        plot = sin_textos_figura(plot_obj), width = ancho, height = alto, dpi = 300, bg = "white"
       )
     }, error = function(e) {
       cat("No se pudo guardar la gráfica '", nombre_archivo, "': ", conditionMessage(e), "\n", sep = "")

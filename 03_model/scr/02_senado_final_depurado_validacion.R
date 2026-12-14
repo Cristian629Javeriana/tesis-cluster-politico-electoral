@@ -41,6 +41,8 @@ set.seed(123)
 hhi_minimo <- 0.25
 umbral_varianza_pca <- 0.80
 semilla_modelos <- 123
+n_boot_k <- 100
+umbral_jaccard_k <- 0.60
 n_iter_paralelo <- 100
 n_boot_gap <- 200
 
@@ -410,6 +412,53 @@ seleccionar_k_recomendado <- function(tabla_k) {
   base_rank$k[1]
 }
 
+seleccionar_k_recomendado <- function(tabla_k) {
+  base <- tabla_k[!is.na(tabla_k$silueta_promedio) & !is.na(tabla_k$davies_bouldin), , drop = FALSE]
+  if (nrow(base) == 0) return(NA_integer_)
+  admisibles <- base[!is.na(base$min_cluster) & base$min_cluster >= 3, , drop = FALSE]
+  if (nrow(admisibles) == 0) admisibles <- base
+  empatados <- admisibles[admisibles$silueta_promedio >= max(admisibles$silueta_promedio) - 0.02, , drop = FALSE]
+  as.integer(empatados$k[order(empatados$davies_bouldin, -empatados$silueta_promedio)][1])
+}
+
+kmeans_cbi_tesis <- function(data, k) {
+  km <- tryCatch(
+    kmeans(data, centers = k, nstart = 50),
+    error = function(e) kmeans(data, centers = k, nstart = 50, iter.max = 100, algorithm = "Lloyd")
+  )
+  list(result = km, nc = k, clusterlist = lapply(seq_len(k), function(i) km$cluster == i), partition = km$cluster, clustermethod = "kmeans")
+}
+
+estabilidad_por_k <- function(scores, k_candidatos) {
+  purrr::map_dfr(k_candidatos, function(k) {
+    cb <- tryCatch(
+      fpc::clusterboot(
+        as.matrix(scores), B = n_boot_k, bootmethod = "boot",
+        clustermethod = kmeans_cbi_tesis, k = k,
+        seed = semilla_modelos, count = FALSE, showplots = FALSE
+      ),
+      error = function(e) NULL
+    )
+    if (is.null(cb)) {
+      return(tibble::tibble(k = k, jaccard_min_fuera_nucleo = NA_real_, n_clusters_inestables = NA_integer_, admisible_estabilidad = FALSE))
+    }
+    tam <- tabulate(cb$partition, cb$nc)
+    jac <- cb$bootmean[-which.max(tam)]
+    tibble::tibble(
+      k = k,
+      jaccard_min_fuera_nucleo = round(min(jac, na.rm = TRUE), 3),
+      n_clusters_inestables = sum(is.na(jac) | jac < umbral_jaccard_k),
+      admisible_estabilidad = all(!is.na(jac) & jac >= umbral_jaccard_k)
+    )
+  })
+}
+
+seleccionar_k_estabilidad <- function(tabla_k) {
+  admisibles <- tabla_k$k[!is.na(tabla_k$admisible_estabilidad) & tabla_k$admisible_estabilidad]
+  if (length(admisibles) == 0) return(as.integer(min(tabla_k$k)))
+  as.integer(max(admisibles))
+}
+
 clasificar_fortaleza_validacion <- function(kmo, k_gap_1se, kw_prop_p, kw_mpios_p, min_cluster) {
   dplyr::case_when(
     !is.na(kmo) && kmo < 0.60 ~ "Cautela: KMO bajo",
@@ -583,7 +632,11 @@ validar_modelo_senado <- function(datos_modelo, nombre_modelo, titulo, k_candida
   tabla_k <- purrr::map_dfr(k_candidatos, ~ evaluar_kmeans(scores, .x)) |>
     dplyr::mutate(modelo = nombre_modelo, titulo = titulo, .before = 1)
 
-  k_recomendado_auto <- seleccionar_k_recomendado(tabla_k)
+  tabla_k <- tabla_k |>
+    dplyr::left_join(estabilidad_por_k(scores, k_candidatos), by = "k")
+  k_recomendado_auto <- seleccionar_k_estabilidad(tabla_k)
+  print(tabla_k[, c("k", "silueta_promedio", "min_cluster", "jaccard_min_fuera_nucleo", "n_clusters_inestables", "admisible_estabilidad")])
+  k_final <- NA_integer_
 
   if (is.na(k_final) || is.null(k_final)) {
     k_usado <- k_recomendado_auto
@@ -1171,19 +1224,19 @@ config_modelos_senado <- list(
   Nacional = list(
     filtro_region = NA_character_,
     titulo = "Senado — Total nacional",
-    k_candidatos = 2:10,
+    k_candidatos = 2:8,
     k_final = 6L
   ),
   Caribe = list(
     filtro_region = "caribe",
     titulo = "Senado — Región Caribe",
-    k_candidatos = 2:10,
+    k_candidatos = 2:8,
     k_final = 7
   ),
   Antioquia_Eje = list(
     filtro_region = "antioquia_eje_cafetero",
     titulo = "Senado — Antioquia-Eje Cafetero",
-    k_candidatos = 2:10,
+    k_candidatos = 2:8,
     k_final = 7
   ),
   Andina_Centro = list(

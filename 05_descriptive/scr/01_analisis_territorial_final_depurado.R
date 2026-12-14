@@ -24,12 +24,18 @@ if (guardar_graficas) {
 # Funciones y estilo originales compartidos con las figuras de validación.
 
 # Origen: 03_model/scr/01_analisis_territorial_final_depurado.R, líneas 65-78 del respaldo previo.
+sin_textos_figura <- function(p) {
+  if (inherits(p, "patchwork")) return((p + patchwork::plot_annotation(title = NULL, subtitle = NULL, caption = NULL)) & ggplot2::labs(title = NULL, subtitle = NULL, caption = NULL))
+  if (inherits(p, "ggplot")) return(p + ggplot2::labs(title = NULL, subtitle = NULL, caption = NULL))
+  p
+}
+
 guardar_plot <- function(plot_obj, nombre_archivo, ancho = 10, alto = 7) {
   if (guardar_graficas) {
     tryCatch({
       ggplot2::ggsave(
         filename = file.path(carpeta_resultados, nombre_archivo),
-        plot = plot_obj, width = ancho, height = alto, dpi = 300, bg = "white"
+        plot = sin_textos_figura(plot_obj), width = ancho, height = alto, dpi = 300, bg = "white"
       )
     }, error = function(e) {
       cat("No se pudo guardar la gráfica '", nombre_archivo, "': ", conditionMessage(e), "\n", sep = "")
@@ -161,6 +167,21 @@ envolver_texto_leyenda <- function(x, ancho = 38) {
          character(1), USE.NAMES = FALSE)
 }
 
+pal_tablero <- c("#2C5697", "#F8CD00", "#00A274", "#EE620A", "#008CA7", "#C8177E", "#1F3F70", "#9DB3D9", "#5F82BC", "#7A5C99", "#B79A00", "#5A5A5A")
+col_nucleo_tablero <- "#C498C9"
+colores_tablero <- function(clusters, nucleo) {
+  claves <- unique(as.character(clusters[!is.na(clusters)]))
+  claves <- claves[order(suppressWarnings(as.numeric(claves)), claves)]
+  otros <- setdiff(claves, as.character(nucleo))
+  colores <- stats::setNames(rep(col_nucleo_tablero, length(claves)), claves)
+  colores[otros] <- rep_len(pal_tablero, length(otros))
+  colores
+}
+nucleo_mayor <- function(clusters) {
+  tabla <- table(as.character(clusters[!is.na(clusters)]))
+  names(tabla)[which.max(tabla)]
+}
+
 mapa_con_leyenda_externa <- function(mapa_sf, dptos_sf, etiquetas_df,
                                      subtitulo, fuente_txt,
                                      max_apellidos_panel = 18,
@@ -173,12 +194,14 @@ mapa_con_leyenda_externa <- function(mapa_sf, dptos_sf, etiquetas_df,
         subtitulo, ")\n", sep = "")
     return(NULL)
   }
+  nucleo_mapa <- if (!is.null(etiquetas_df) && nrow(etiquetas_df) > 0 && "n_apellidos" %in% names(etiquetas_df)) as.character(etiquetas_df$cluster[which.max(etiquetas_df$n_apellidos)]) else nucleo_mayor(mapa_sf$cluster)
+  colores_mapa <- colores_tablero(c(as.character(mapa_sf$cluster), if (!is.null(etiquetas_df)) as.character(etiquetas_df$cluster)), nucleo_mapa)
 
   p_mapa <- ggplot2::ggplot(mapa_sf) +
-    ggplot2::geom_sf(ggplot2::aes(fill = factor(cluster)), color = NA) +
+    ggplot2::geom_sf(ggplot2::aes(fill = factor(cluster)), color = "white", linewidth = 0.05) +
     ggplot2::geom_sf(data = dptos_sf, fill = NA, color = "white",
                      linewidth = .3) +
-    ggplot2::scale_fill_manual(values = pal_okabe, na.value = "grey92",
+    ggplot2::scale_fill_manual(values = colores_mapa, na.value = "#EFEFEF",
                                name = "Cl\u00faster dominante") +
     ggplot2::labs(title = NULL, subtitle = subtitulo, caption = fuente_txt) +
     tema_tesis +
@@ -199,22 +222,22 @@ mapa_con_leyenda_externa <- function(mapa_sf, dptos_sf, etiquetas_df,
         ggrepel::geom_label_repel(
           data = et_mapa, inherit.aes = FALSE,
           ggplot2::aes(x = X, y = Y, label = id),
-          size = 3.1, fontface = "bold", color = "white", fill = "#1F3B5C",
+          size = 3.1, fontface = "bold", color = "white", fill = "#1F3F70",
           label.size = 0, label.r = grid::unit(.4, "lines"),
           box.padding = .18, point.padding = .08,
-          min.segment.length = .3, segment.color = "#1F3B5C", seed = 123)
+          min.segment.length = .3, segment.color = "#1F3F70", seed = 123)
     } else {
       p_mapa <- p_mapa +
         ggplot2::geom_label(
           data = et_mapa, inherit.aes = FALSE,
           ggplot2::aes(x = X, y = Y, label = id),
-          size = 3.1, fontface = "bold", color = "white", fill = "#1F3B5C",
+          size = 3.1, fontface = "bold", color = "white", fill = "#1F3F70",
           label.size = 0, label.r = grid::unit(.4, "lines"))
     }
   }
 
   # 2) Panel lateral: chip de color con el numero + listado de apellidos
-  et$col_chip <- unname(pal_okabe[as.character(et$cluster)])
+  et$col_chip <- unname(colores_mapa[as.character(et$cluster)])
   et$col_chip[is.na(et$col_chip)] <- "#666666"
   et$col_num <- color_texto_contraste(et$col_chip)
 
@@ -291,15 +314,21 @@ mapa_con_leyenda_externa <- function(mapa_sf, dptos_sf, etiquetas_df,
     ggplot2::scale_color_identity() +
     ggplot2::annotate("text", x = 0, y = 0.9, hjust = 0, vjust = 1,
                       label = "Cl\u00fasteres y apellidos dominantes",
-                      fontface = "bold", size = 3.4, color = "#1F3B5C") +
+                      fontface = "bold", size = 3.4, color = "#1F3F70") +
     ggplot2::scale_x_continuous(limits = c(-0.06, 1.45)) +
     ggplot2::scale_y_continuous(limits = c(min(et$y) - 1.2, 1.5)) +
     ggplot2::theme_void()
 
   if (requireNamespace("patchwork", quietly = TRUE)) {
-    return(patchwork::wrap_plots(p_mapa, p_leyenda, widths = c(2.6, 1.6)))
+    return(patchwork::wrap_plots(p_mapa, p_leyenda, widths = c(3.2, 1.5)))
   }
   p_mapa
+}
+
+mapa_con_leyenda_original <- mapa_con_leyenda_externa
+
+mapa_con_leyenda_externa <- function(mapa_sf, dptos_sf, etiquetas_df, subtitulo, fuente_txt, max_apellidos_panel = 18, max_lineas_panel = 42, ancho_texto = 38) {
+  mapa_con_leyenda_original(mapa_sf, dptos_sf, etiquetas_df, subtitulo, fuente_txt, max_apellidos_panel, max_lineas_panel, ancho_texto)
 }
 
 # Devuelve una fila por cluster presente en el mapa: numero de zona,
@@ -528,7 +557,7 @@ p_contraccion <- ggplot(df_contraccion,
                      name = "Cargo", labels = c("Asamblea", "C\u00e1mara")) +
   scale_y_continuous(expand = expansion(mult = c(.05, .15))) +
   labs(title = NULL,
-       subtitle = "Contracci\u00f3n de la competencia: apellidos ganadores \u00fanicos por per\u00edodo (cargos con serie 1958-2023)",
+       subtitle = "Apellidos ganadores \u00fanicos por per\u00edodo en los cargos con serie larga (conteo sin normalizar por elecciones ni curules)",
        x = NULL, y = "Apellidos ganadores \u00fanicos",
        caption = "Fuente: elaboraci\u00f3n propia.") +
   tema_tesis +
@@ -579,7 +608,7 @@ guardar_plot <- function(plot_obj, nombre_archivo, ancho = 10, alto = 7) {
   if (guardar_graficas) {
     ggplot2::ggsave(
       filename = file.path(carpeta_resultados, nombre_archivo),
-      plot = plot_obj,
+      plot = sin_textos_figura(plot_obj),
       width = ancho,
       height = alto,
       dpi = 300
@@ -793,12 +822,12 @@ mapa_cluster_region <- function(mpio, datos, km_region, region_sel, titulo) {
     summarise(.groups = "drop")
 
   ggplot(mapa_region) +
-    geom_sf(aes(fill = factor(cluster)), color = NA) +
-    geom_sf(data = dptos_region, fill = NA, color = "white", linewidth = 0.25) +
+    geom_sf(aes(fill = factor(cluster)), color = "white", linewidth = 0.05) +
+    geom_sf(data = dptos_region, fill = NA, color = "white", linewidth = 0.45) +
     scale_fill_manual(
-      values = colores_cluster,
+      values = colores_tablero(km_region$cluster, nucleo_mayor(km_region$cluster)),
       name = "Clúster",
-      na.value = "grey90"
+      na.value = "#EFEFEF"
     ) +
     labs(
       title = titulo,
