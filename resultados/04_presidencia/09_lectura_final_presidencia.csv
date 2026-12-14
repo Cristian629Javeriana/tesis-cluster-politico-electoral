@@ -1,0 +1,8 @@
+"modelo","titulo","k_final","n_apellidos","n_comp_usados","kmo","k_gap_1se","k_nbclust","silueta_promedio","davies_bouldin","min_cluster","kw_prop_p","kw_municipios_p","kw_dptos_p","interpretacion"
+"Amazonia","Presidencia — Región Amazonía",7,50,2,0.761,2,3,0.6383,0.5028,2,0,0.019012,0.978154,"Cautela: clúster pequeño / posible outlier"
+"Andina_Centro","Presidencia — Región Andina Centro",5,53,2,0.999,4,7,0.7464,0.525,4,0,0.014969,NA,"Fuerte: diferencias sustantivas"
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",7,53,2,0.996,4,3,0.6944,0.5713,2,0,0.038053,NA,"Cautela: clúster pequeño / posible outlier"
+"Caribe","Presidencia — Región Caribe",8,51,2,0.997,2,3,0.6183,0.4542,1,0,0.000488,NA,"Cautela: clúster pequeño / posible outlier"
+"Llanos","Presidencia — Región Llanos",5,51,3,0.837,5,2,0.688,0.6694,4,0,0.017429,NA,"Fuerte: diferencias sustantivas"
+"Nacional","Presidencia — Total nacional",5,53,4,1,5,2,0.6811,0.6608,3,0,0.000909,0.854856,"Fuerte: diferencias sustantivas"
+"Pacifico","Presidencia — Región Pacífico",7,52,3,0.995,7,8,0.6622,0.5877,1,0,0.021106,NA,"Cautela: clúster pequeño / posible outlier"

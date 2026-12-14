@@ -1,0 +1,6 @@
+"tipo_cargo","n_ganadores","n_apellidos_unicos","n_departamentos","n_elecciones","fecha_min","fecha_max"
+"alcaldia",9359,1641,33,9,1994-10-30,2023-10-29
+"asamblea",10444,1681,33,25,1962-03-18,2023-10-29
+"camara",4440,818,33,19,1962-03-18,2022-03-13
+"gobernacion",311,207,32,10,1991-08-27,2023-10-29
+"TOTAL",24554,2516,33,45,1962-03-18,2023-10-29

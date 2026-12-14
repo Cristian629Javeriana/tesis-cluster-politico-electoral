@@ -1,0 +1,14 @@
+﻿flujo,modelo,celdas_totales,n_estructural,n_competitivo,n_ausencia_informacion,pct_del_total_estructural,pct_del_total_competitivo,pct_del_total_ausencia_informacion
+Territorial,caribe,55160,50940,63,42,92.3,0.1,0.1
+Territorial,antioquia,24386,18879,137,5,77.4,0.6,0
+Territorial,andina,143418,134339,153,8,93.7,0.1,0
+Territorial,pacifico,37024,32533,92,33,87.9,0.2,0.1
+Territorial,llanos,5664,4859,13,0,85.8,0.2,0
+Territorial,amazonia,5959,5069,82,21,85.1,1.4,0.4
+Senado,Nacional,172634,0,51801,14890,0,30,8.6
+Senado,Caribe,27777,0,5918,193,0,21.3,0.7
+Senado,Antioquia_Eje,25098,0,7315,42,0,29.1,0.2
+Senado,Andina_Centro,69454,0,23119,5658,0,33.3,8.1
+Senado,Pacifico,25098,0,8316,117,0,33.1,0.5
+Senado,Llanos,8319,0,3171,28,0,38.1,0.3
+Senado,Amazonia,8178,0,3962,142,0,48.4,1.7

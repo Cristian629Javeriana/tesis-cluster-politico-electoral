@@ -1,0 +1,50 @@
+"modelo","titulo","k","wss","calinski_harabasz","davies_bouldin","dunn","silueta_promedio","min_cluster","max_cluster","n_clusters_pequenos","jaccard_min_fuera_nucleo","n_clusters_inestables","admisible_estabilidad"
+"Nacional","Presidencia — Total nacional",2,17513.5633689101,104.8538,0.6477,0.1911,0.6873,15,38,0,0.99,0,TRUE
+"Nacional","Presidencia — Total nacional",3,11451.451980215,91.8426,0.8043,0.1969,0.6938,7,38,0,0.834,0,TRUE
+"Nacional","Presidencia — Total nacional",4,7515.13810098209,99.9881,0.7344,0.1426,0.6682,6,32,0,0.872,0,TRUE
+"Nacional","Presidencia — Total nacional",5,5250.50562282271,110.3212,0.6608,0.2104,0.6811,3,32,0,0.729,0,TRUE
+"Nacional","Presidencia — Total nacional",6,4418.05385398771,104.4724,0.6624,0.2254,0.6665,1,32,2,0.466,2,FALSE
+"Nacional","Presidencia — Total nacional",7,3409.10419193716,112.695,0.5993,0.2168,0.656,1,32,2,0.476,2,FALSE
+"Nacional","Presidencia — Total nacional",8,2545.89446908674,128.7151,0.5371,0.1117,0.6271,1,29,2,0.518,3,FALSE
+"Caribe","Presidencia — Región Caribe",2,2213.29655498809,141.8588,0.5197,0.1844,0.7303,15,36,0,0.991,0,TRUE
+"Caribe","Presidencia — Región Caribe",3,1294.17988524791,135.872,0.6059,0.2296,0.7383,6,36,0,0.788,0,TRUE
+"Caribe","Presidencia — Región Caribe",4,745.070800859207,165.607,0.5713,0.19,0.7095,5,33,0,0.698,0,TRUE
+"Caribe","Presidencia — Región Caribe",5,473.233766713733,197.997,0.5999,0.2329,0.6989,3,30,0,0.591,1,FALSE
+"Caribe","Presidencia — Región Caribe",6,310.587746578977,240.8123,0.4604,0.3283,0.7059,1,30,1,0.573,1,FALSE
+"Caribe","Presidencia — Región Caribe",7,241.025949850564,254.9637,0.4125,0.3283,0.6933,1,30,2,0.516,2,FALSE
+"Caribe","Presidencia — Región Caribe",8,207.131207746257,249.5276,0.4542,0.0562,0.6183,1,24,2,0.633,0,TRUE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",2,2259.75740121474,139.1184,0.536,0.1263,0.7124,13,40,0,0.958,0,TRUE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",3,1181.85616101855,153.1932,0.6591,0.1543,0.7024,7,34,0,0.814,0,TRUE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",4,598.73272448409,213.4707,0.5023,0.105,0.7317,4,33,0,0.762,0,TRUE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",5,414.271561228428,232.0124,0.5618,0.1373,0.7367,3,33,0,0.634,0,TRUE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",6,285.627891654675,267.8318,0.5434,0.207,0.7238,2,32,1,0.537,1,FALSE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",7,225.180118806371,279.142,0.5713,0.1963,0.6944,2,30,1,0.674,0,TRUE
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",8,191.528799694554,276.3172,0.6274,0.266,0.6735,2,30,2,0.477,1,FALSE
+"Andina_Centro","Presidencia — Región Andina Centro",2,6736.59337546639,110.9811,0.6064,0.1152,0.6823,18,35,0,0.946,0,TRUE
+"Andina_Centro","Presidencia — Región Andina Centro",3,3520.6996515019,126.9307,0.7087,0.1244,0.7145,9,35,0,0.794,0,TRUE
+"Andina_Centro","Presidencia — Región Andina Centro",4,1682.3956312221,191.3881,0.562,0.2211,0.7371,6,33,0,0.936,0,TRUE
+"Andina_Centro","Presidencia — Región Andina Centro",5,1137.33169157342,213.7505,0.525,0.2824,0.7464,4,33,0,0.764,0,TRUE
+"Andina_Centro","Presidencia — Región Andina Centro",6,862.709251540994,223.7299,0.514,0.2314,0.7126,3,32,0,0.58,1,FALSE
+"Andina_Centro","Presidencia — Región Andina Centro",7,646.850951129893,245.9262,0.4572,0.2613,0.706,1,32,1,0.538,1,FALSE
+"Andina_Centro","Presidencia — Región Andina Centro",8,492.324735947628,272.9528,0.5455,0.3663,0.6916,1,32,1,0.587,1,FALSE
+"Pacifico","Presidencia — Región Pacífico",2,2823.68220935143,94.6006,0.6686,0.2023,0.6688,14,38,0,0.983,0,TRUE
+"Pacifico","Presidencia — Región Pacífico",3,1707.08119048129,92.7001,0.7906,0.0997,0.6604,9,33,0,0.877,0,TRUE
+"Pacifico","Presidencia — Región Pacífico",4,1158.36662088582,96.795,0.6311,0.0997,0.6938,2,33,1,0.605,0,TRUE
+"Pacifico","Presidencia — Región Pacífico",5,780.545790558716,111.1793,0.5809,0.0896,0.689,2,29,1,0.811,0,TRUE
+"Pacifico","Presidencia — Región Pacífico",6,530.971718604355,132.2922,0.5052,0.1479,0.6877,1,29,2,0.549,1,FALSE
+"Pacifico","Presidencia — Región Pacífico",7,439.754641962912,131.7729,0.5877,0.1403,0.6622,1,27,2,0.61,0,TRUE
+"Pacifico","Presidencia — Región Pacífico",8,397.312590377891,122.9071,0.6395,0.1403,0.6574,1,27,3,0.514,1,FALSE
+"Llanos","Presidencia — Región Llanos",2,749.05641829745,123.1627,0.576,0.2681,0.7054,14,37,0,0.994,0,TRUE
+"Llanos","Presidencia — Región Llanos",3,494.869677454671,103.6374,0.671,0.332,0.7038,4,37,0,0.754,0,TRUE
+"Llanos","Presidencia — Región Llanos",4,333.37027643928,108.0155,0.6433,0.469,0.6775,4,36,0,0.69,0,TRUE
+"Llanos","Presidencia — Región Llanos",5,211.672067557771,131.4854,0.6694,0.3129,0.688,4,31,0,0.859,0,TRUE
+"Llanos","Presidencia — Región Llanos",6,166.583045757161,133.19,0.5615,0.3133,0.6799,1,31,1,0.541,1,FALSE
+"Llanos","Presidencia — Región Llanos",7,132.393698630918,138.4445,0.6167,0.3741,0.6589,1,31,1,0.576,1,FALSE
+"Llanos","Presidencia — Región Llanos",8,116.363042687935,132.7925,0.541,0.1415,0.5661,1,25,2,0.565,1,FALSE
+"Amazonia","Presidencia — Región Amazonía",2,569.752212077308,137.6992,0.5064,0.2537,0.7242,14,36,0,0.997,0,TRUE
+"Amazonia","Presidencia — Región Amazonía",3,292.956475382362,153.3152,0.4174,0.4108,0.7512,4,36,0,0.908,0,TRUE
+"Amazonia","Presidencia — Región Amazonía",4,168.715306053514,184.9925,0.5119,0.1433,0.6894,4,28,0,0.875,0,TRUE
+"Amazonia","Presidencia — Región Amazonía",5,103.58889898233,228.1334,0.4571,0.2155,0.6956,2,28,1,0.814,0,TRUE
+"Amazonia","Presidencia — Región Amazonía",6,85.7823695594769,217.3202,0.4021,0.2242,0.6834,1,28,2,0.314,1,FALSE
+"Amazonia","Presidencia — Región Amazonía",7,68.9410712664896,221.9697,0.5028,0.0406,0.6383,2,23,1,0.619,0,TRUE
+"Amazonia","Presidencia — Región Amazonía",8,51.1345418436365,252.6376,0.4586,0.0535,0.6277,1,23,2,0.597,1,FALSE

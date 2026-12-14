@@ -1,0 +1,70 @@
+﻿modelo,cluster,n,dpto_modal,pureza,p_permutacion,nom_dpto_catalogo
+Territorial_caribe,2,7,20,1,0.000499750124937531,Cesar
+Territorial_caribe,3,7,47,0.857,0.00199900049975013,Magdalena
+Territorial_caribe,4,4,8,1,0.00349825087456272,Atlántico
+Territorial_caribe,5,3,13,1,0.023488255872064,Bolívar
+Territorial_caribe,6,7,23,1,0.000499750124937531,Córdoba
+Territorial_antioquia,1,3,17,0.667,0.901049475262369,Caldas
+Territorial_antioquia,3,2,5,1,0.571214392803598,Antioquia
+Territorial_andina,2,2,68,1,0.175412293853073,Santander
+Territorial_andina,3,2,73,1,0.182408795602199,Tolima
+Territorial_andina,4,3,25,1,0.0469765117441279,Cundinamarca
+Territorial_andina,5,3,54,1,0.039480259870065,Norte de Santander
+Territorial_andina,6,2,15,1,0.173913043478261,Boyacá
+Territorial_andina,7,2,41,1,0.195402298850575,Huila
+Territorial_pacifico,1,6,52,1,0.00249875062468766,Nariño
+Territorial_pacifico,2,2,52,1,0.255372313843079,Nariño
+Territorial_pacifico,4,18,52,0.944,0.000499750124937531,Nariño
+Territorial_pacifico,5,4,76,1,0.0254872563718141,Valle del Cauca
+Territorial_pacifico,6,4,27,1,0.0259870064967516,Chocó
+Territorial_pacifico,7,4,19,1,0.0214892553723138,Cauca
+Territorial_llanos,2,3,50,1,0.104947526236882,Meta
+Territorial_llanos,3,2,81,1,0.293853073463268,Arauca
+Territorial_llanos,4,18,81,0.944,0.000499750124937531,Arauca
+Territorial_llanos,5,2,85,1,0.299350324837581,Casanare
+Territorial_llanos,6,2,50,1,0.316341829085457,Meta
+Territorial_llanos,7,4,85,1,0.0354822588705647,Casanare
+Territorial_llanos,8,1,99,1,,Vichada
+Territorial_amazonia,1,2,94,1,0.231884057971015,Guainía
+Territorial_amazonia,2,4,97,1,0.0184907546226887,Vaupés
+Territorial_amazonia,3,2,91,1,0.223388305847076,Amazonas
+Territorial_amazonia,5,2,18,1,0.249375312343828,Caquetá
+Territorial_amazonia,6,6,86,1,0.00199900049975013,Putumayo
+Territorial_amazonia,7,6,18,1,0.000999500249875062,Caquetá
+Senado_Nacional,1,6,15,1,0.000499750124937531,Boyacá
+Senado_Caribe,1,5,20,1,0.00199900049975013,Cesar
+Senado_Caribe,2,9,23,1,0.000499750124937531,Córdoba
+Senado_Caribe,3,7,13,1,0.000499750124937531,Bolívar
+Senado_Caribe,4,2,44,1,0.164917541229385,La Guajira
+Senado_Caribe,5,4,8,1,0.00699650174912544,Atlántico
+Senado_Caribe,6,8,47,1,0.000499750124937531,Magdalena
+Senado_Caribe,7,3,70,1,0.0269865067466267,Sucre
+Senado_Antioquia_Eje,1,2,66,1,0.622688655672164,Risaralda
+Senado_Antioquia_Eje,2,8,17,0.875,0.458770614692654,Caldas
+Senado_Antioquia_Eje,3,7,5,1,0.168415792103948,Antioquia
+Senado_Antioquia_Eje,4,1,5,1,,Antioquia
+Senado_Antioquia_Eje,5,2,5,1,0.623688155922039,Antioquia
+Senado_Antioquia_Eje,6,9,5,1,0.0929535232383808,Antioquia
+Senado_Antioquia_Eje,7,3,63,1,0.486256871564218,Quindío
+Senado_Andina_Centro,1,8,54,1,0.000499750124937531,Norte de Santander
+Senado_Andina_Centro,2,2,73,1,0.227386306846577,Tolima
+Senado_Andina_Centro,3,9,68,1,0.000499750124937531,Santander
+Senado_Andina_Centro,4,3,41,1,0.079960019990005,Huila
+Senado_Andina_Centro,5,6,15,1,0.00349825087456272,Boyacá
+Senado_Andina_Centro,6,8,25,1,0.000999500249875062,Cundinamarca
+Senado_Pacifico,2,3,19,1,0.087456271864068,Cauca
+Senado_Pacifico,3,7,52,1,0.00249875062468766,Nariño
+Senado_Pacifico,4,12,27,1,0.000499750124937531,Chocó
+Senado_Pacifico,5,3,76,1,0.0994502748625687,Valle del Cauca
+Senado_Pacifico,6,6,76,1,0.00549725137431284,Valle del Cauca
+Senado_Pacifico,7,1,19,1,,Cauca
+Senado_Llanos,1,2,85,1,0.330334832583708,Casanare
+Senado_Llanos,2,1,85,1,,Casanare
+Senado_Llanos,3,27,81,0.333,0.997501249375312,Arauca
+Senado_Llanos,5,10,81,0.7,0.11344327836082,Arauca
+Senado_Llanos,6,1,50,1,,Meta
+Senado_Llanos,7,2,50,1,0.337331334332834,Meta
+Senado_Amazonia,1,12,94,0.75,0.00199900049975013,Guainía
+Senado_Amazonia,3,6,86,1,0.00149925037481259,Putumayo
+Senado_Amazonia,4,6,18,1,0.00149925037481259,Caquetá
+Senado_Amazonia,5,1,97,1,,Vaupés

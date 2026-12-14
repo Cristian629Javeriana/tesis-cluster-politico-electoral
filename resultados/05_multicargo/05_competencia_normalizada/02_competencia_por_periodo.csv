@@ -1,0 +1,17 @@
+﻿tipo_cargo,periodo,n_elecciones,cargos_por_eleccion,apellidos_por_eleccion,apellidos_por_cargo,numero_efectivo_apellidos,pct_apellidos_que_repiten,apellidos_unicos_periodo_figura_7_2
+alcaldia,Post-Constitución 1991 (1991-2002),3,985,503.7,0.512,225.8,46.2,953
+alcaldia,Consolidación (2003-2014),3,1034.3,519.3,0.503,236.5,45.5,989
+alcaldia,Período reciente (2015-2023),3,1100.3,548.7,0.499,245,49.7,1016
+asamblea,Frente Nacional (1958-1974),7,417.3,259.6,0.624,156.5,42.4,845
+asamblea,Transición (1975-1990),8,411,282.1,0.687,185.8,48.5,883
+asamblea,Post-Constitución 1991 (1991-2002),4,495.8,328.5,0.663,194.6,51.3,712
+asamblea,Consolidación (2003-2014),3,411,275.7,0.671,171.8,53.7,519
+asamblea,Período reciente (2015-2023),3,404.7,271,0.67,173.7,57.6,487
+camara,Frente Nacional (1958-1974),6,273.7,153.3,0.572,108.4,43.5,463
+camara,Transición (1975-1990),4,246,160.8,0.653,111.4,57,337
+camara,Post-Constitución 1991 (1991-2002),4,193.2,133.2,0.735,86,52.6,299
+camara,Consolidación (2003-2014),3,232,133.3,0.579,21.3,49.9,251
+camara,Período reciente (2015-2023),2,193.5,125.5,0.697,57.1,47.1,197
+gobernacion,Post-Constitución 1991 (1991-2002),4,30.2,29,0.959,28,8.8,104
+gobernacion,Consolidación (2003-2014),3,31.3,29,0.926,27.3,10.3,77
+gobernacion,Período reciente (2015-2023),3,32,31,0.969,30.2,8.6,82

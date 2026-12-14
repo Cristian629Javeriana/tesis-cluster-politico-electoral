@@ -1,0 +1,45 @@
+"modelo","titulo","cluster","tipo_cluster","n_apellidos_cluster","prop_votacion_promedio","prop_votacion_mediana","n_apellidos","n_municipios","n_dptos","n_elecciones","votos_total"
+"Nacional","Presidencia — Total nacional",1,"Núcleo interpretable",7,0.24299193979649,0.108223872073101,7,1117,33,10,17794399
+"Nacional","Presidencia — Total nacional",2,"Núcleo interpretable",5,0.562520595197664,0.587974683544304,5,1055,33,7,20454713
+"Nacional","Presidencia — Total nacional",3,"Núcleo interpretable",6,0.560133397717499,0.572851494068772,6,1121,33,9,68774745
+"Nacional","Presidencia — Total nacional",4,"Núcleo interpretable",3,0.356984160701612,0.303677855665009,3,1121,33,6,35295407
+"Nacional","Presidencia — Total nacional",5,"Núcleo interpretable",32,0.0184620922929724,0.00128794848206072,32,1121,33,10,7886239
+"Caribe","Presidencia — Región Caribe",1,"Atípico / posible outlier",1,0.761493960821382,0.779971345210628,1,197,8,2,3659683
+"Caribe","Presidencia — Región Caribe",2,"Núcleo interpretable",3,0.363199396355528,0.348015593469742,3,197,8,6,3701757
+"Caribe","Presidencia — Región Caribe",3,"Núcleo interpretable",5,0.479410590401074,0.493419568323682,5,197,8,5,12083936
+"Caribe","Presidencia — Región Caribe",4,"Núcleo interpretable",7,0.224948166031894,0.16683314234857,7,162,8,8,2894447
+"Caribe","Presidencia — Región Caribe",5,"Atípico / posible outlier",1,0.877778030609664,0.944147551290409,1,133,8,2,791190
+"Caribe","Presidencia — Región Caribe",6,"Núcleo interpretable",4,0.607540187360548,0.62238543828836,4,162,8,5,3378202
+"Caribe","Presidencia — Región Caribe",7,"Núcleo interpretable",24,0.0029195381195986,0.000667334000667334,24,194,8,9,111716
+"Caribe","Presidencia — Región Caribe",8,"Núcleo interpretable",6,0.0614445394503628,0.0244089653054959,6,197,8,7,821748
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",1,"Núcleo interpretable",3,0.273022654968666,0.214735918302218,3,178,4,6,4660312
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",2,"Núcleo interpretable",6,0.690275742054927,0.731414868105516,6,178,4,8,13700434
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",3,"Núcleo interpretable",4,0.256841120314286,0.140661349285477,4,175,4,6,2164996
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",4,"Atípico / posible outlier",2,0.4772786324134,0.473647458455791,2,177,4,5,3988141
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",5,"Núcleo interpretable",30,0.00779837867027089,0.0011983223487118,30,178,4,9,468079
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",6,"Núcleo interpretable",4,0.466528696387542,0.48219596221389,4,175,4,5,2868916
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",7,"Núcleo interpretable",4,0.104414805088718,0.0559952698125541,4,178,4,6,1070916
+"Andina_Centro","Presidencia — Región Andina Centro",1,"Núcleo interpretable",5,0.280397769245824,0.191598360655738,5,451,7,10,15727781
+"Andina_Centro","Presidencia — Región Andina Centro",2,"Núcleo interpretable",6,0.608330635101666,0.642205563923931,6,451,7,9,28892760
+"Andina_Centro","Presidencia — Región Andina Centro",3,"Núcleo interpretable",5,0.497748671931304,0.501709262575289,5,446,7,7,7997844
+"Andina_Centro","Presidencia — Región Andina Centro",4,"Núcleo interpretable",4,0.303449869625475,0.170878932129362,4,451,7,10,5935338
+"Andina_Centro","Presidencia — Región Andina Centro",5,"Núcleo interpretable",33,0.0174198458379398,0.00139421403067109,33,451,7,10,3694044
+"Pacifico","Presidencia — Región Pacífico",1,"Atípico / posible outlier",1,0.796073241907041,0.908028059236165,1,141,4,2,882148
+"Pacifico","Presidencia — Región Pacífico",2,"Núcleo interpretable",6,0.126486691150092,0.0569094238625158,6,178,4,8,1649074
+"Pacifico","Presidencia — Región Pacífico",3,"Núcleo interpretable",5,0.244926917727942,0.135637206758623,5,178,4,7,2739469
+"Pacifico","Presidencia — Región Pacífico",4,"Núcleo interpretable",5,0.420603313846348,0.400643167596586,5,178,4,9,6827012
+"Pacifico","Presidencia — Región Pacífico",5,"Núcleo interpretable",27,0.00506559423426431,0.000997506234413965,27,177,4,9,229630
+"Pacifico","Presidencia — Región Pacífico",6,"Núcleo interpretable",6,0.449367042438966,0.459826160695357,6,177,4,9,5794512
+"Pacifico","Presidencia — Región Pacífico",7,"Atípico / posible outlier",2,0.670514234939003,0.694552412844585,2,178,4,4,7092847
+"Llanos","Presidencia — Región Llanos",1,"Núcleo interpretable",31,0.0201056839430334,0.00181086987260161,31,59,4,12,188551
+"Llanos","Presidencia — Región Llanos",2,"Núcleo interpretable",4,0.725909302931685,0.838546922300706,4,52,4,6,344972
+"Llanos","Presidencia — Región Llanos",3,"Núcleo interpretable",4,0.332649594892729,0.249760013962824,4,59,4,7,923848
+"Llanos","Presidencia — Región Llanos",4,"Núcleo interpretable",6,0.230820719336353,0.0916666666666667,6,59,4,10,455353
+"Llanos","Presidencia — Región Llanos",5,"Núcleo interpretable",6,0.632479177482739,0.700022562736604,6,59,4,7,2420588
+"Amazonia","Presidencia — Región Amazonía",1,"Atípico / posible outlier",2,0.592555984294712,0.605715444425798,2,58,6,4,610173
+"Amazonia","Presidencia — Región Amazonía",2,"Núcleo interpretable",3,0.245313833833457,0.188798585174248,3,58,6,8,242246
+"Amazonia","Presidencia — Región Amazonía",3,"Núcleo interpretable",23,0.0082006920752133,0.000575605990410616,23,58,6,11,16336
+"Amazonia","Presidencia — Región Amazonía",4,"Núcleo interpretable",6,0.0769117501226153,0.0554796381919039,6,58,6,3,48790
+"Amazonia","Presidencia — Región Amazonía",5,"Núcleo interpretable",4,0.600862540947364,0.580562659846547,4,41,6,6,175267
+"Amazonia","Presidencia — Región Amazonía",6,"Núcleo interpretable",5,0.22864307573927,0.0732946022221657,5,51,6,8,118040
+"Amazonia","Presidencia — Región Amazonía",7,"Núcleo interpretable",7,0.454836739585279,0.459965928449744,7,58,6,9,834407

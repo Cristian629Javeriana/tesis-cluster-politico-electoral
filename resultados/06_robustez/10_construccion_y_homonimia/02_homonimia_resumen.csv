@@ -1,0 +1,43 @@
+﻿region,es_nucleo,categoria,n,pct
+amazonia,FALSE,1 persona,14,63.6
+amazonia,FALSE,2 a 3 personas,7,31.8
+amazonia,FALSE,4 a 9 personas,1,4.5
+amazonia,TRUE,1 persona,52,65.8
+amazonia,TRUE,2 a 3 personas,24,30.4
+amazonia,TRUE,4 a 9 personas,3,3.8
+andina,FALSE,10 o más personas,2,14.3
+andina,FALSE,2 a 3 personas,5,35.7
+andina,FALSE,4 a 9 personas,7,50
+andina,TRUE,1 persona,76,25
+andina,TRUE,10 o más personas,13,4.3
+andina,TRUE,2 a 3 personas,102,33.6
+andina,TRUE,4 a 9 personas,113,37.2
+antioquia,FALSE,10 o más personas,3,60
+antioquia,FALSE,2 a 3 personas,1,20
+antioquia,FALSE,4 a 9 personas,1,20
+antioquia,TRUE,1 persona,49,37.1
+antioquia,TRUE,10 o más personas,11,8.3
+antioquia,TRUE,2 a 3 personas,36,27.3
+antioquia,TRUE,4 a 9 personas,36,27.3
+caribe,FALSE,1 persona,8,28.6
+caribe,FALSE,10 o más personas,3,10.7
+caribe,FALSE,2 a 3 personas,8,28.6
+caribe,FALSE,4 a 9 personas,9,32.1
+caribe,TRUE,1 persona,64,25.4
+caribe,TRUE,10 o más personas,10,4
+caribe,TRUE,2 a 3 personas,123,48.8
+caribe,TRUE,4 a 9 personas,55,21.8
+llanos,FALSE,1 persona,18,56.2
+llanos,FALSE,2 a 3 personas,11,34.4
+llanos,FALSE,4 a 9 personas,3,9.4
+llanos,TRUE,1 persona,37,57.8
+llanos,TRUE,2 a 3 personas,21,32.8
+llanos,TRUE,4 a 9 personas,6,9.4
+pacifico,FALSE,1 persona,5,13.2
+pacifico,FALSE,10 o más personas,9,23.7
+pacifico,FALSE,2 a 3 personas,9,23.7
+pacifico,FALSE,4 a 9 personas,15,39.5
+pacifico,TRUE,1 persona,49,28.8
+pacifico,TRUE,10 o más personas,5,2.9
+pacifico,TRUE,2 a 3 personas,78,45.9
+pacifico,TRUE,4 a 9 personas,38,22.4

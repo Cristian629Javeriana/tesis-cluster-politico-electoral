@@ -1,0 +1,7 @@
+﻿region,n_doble_original,doble_original,n_doble_medio_replicas,jaccard_medio_con_original,pct_replicas_identicas
+caribe,10,"BESAILE, BLEL, FARELO, GNECCO, MANZUR, PIMIENTO, PINEDO, RAPAG, VILLADIEGO, VIVES",7.56,0,0
+antioquia,3,"ECHEVERRI, GAVIRIA, ZAPATA",2.93,0,0
+andina,3,"CHAVARRO, ROZO, VILLAMIZAR",2.45,0,0
+pacifico,6,"ALBORNOZ, BENAVIDES, ENRIQUEZ, PAREDES, VELASCO, ZAMBRANO",6.2,0,0
+llanos,0,"",0,,
+amazonia,0,"",0.44,0,0

@@ -1,0 +1,83 @@
+﻿flujo,modelo,cluster,n_apellidos,jaccard_medio,veces_disuelto,veces_recuperado,b_replicas,coincidencia_con_particion_original,lectura,apellidos
+Senado,Amazonia,1,12,0.767,20,61,100,1,Estable,"ECHEVERRY, ESPINOSA, GARCES, GIL, HERNANDEZ, MONTES, MUSTAFA, PINACUE, RESTREPO, RODRIGUEZ, ROJAS, VELEZ"
+Senado,Amazonia,2,116,0.95,0,100,100,1,Muy estable,Núcleo mayoritario (116 apellidos)
+Senado,Amazonia,3,6,0.902,6,78,100,1,Muy estable,"ALBORNOZ, ALVAREZ, BENAVIDES, ENRIQUEZ, PAREDES, ZAMBRANO"
+Senado,Amazonia,4,6,0.869,13,76,100,1,Muy estable,"CHAVARRO, FARELO, FERRO, RAMIREZ, VELASCO, VILLALBA"
+Senado,Amazonia,5,1,0.71,31,69,100,1,Patrón con cautela,TORRES
+Senado,Andina_Centro,1,8,0.851,14,79,100,1,Muy estable,"BARRIGA, BENITEZ, CHAVEZ, CLAVIJO, CORZO, CRISTO, DIAZ, MORA"
+Senado,Andina_Centro,2,2,0.745,28,72,100,1,Patrón con cautela,"BARRETO, LASERNA"
+Senado,Andina_Centro,3,9,0.963,1,95,100,1,Muy estable,"AGUILAR, CARRIZOSA, DURAN, GIL, MARIN, MUSTAFA, PINTO, REYES, VILLAMIZAR"
+Senado,Andina_Centro,4,3,0.88,13,87,100,1,Muy estable,"BRAVO, CHAVARRO, VILLALBA"
+Senado,Andina_Centro,5,6,0.933,7,86,100,1,Muy estable,"ESPITIA, LONDONO, PEDRAZA, RAMIREZ, ROJAS, RUEDA"
+Senado,Andina_Centro,6,8,0.836,11,64,100,1,Estable,"FERRO, GUTIERREZ, NUNEZ, RESTREPO, RODRIGUEZ, ROZO, SANCHEZ, TAMAYO"
+Senado,Andina_Centro,7,118,0.984,0,100,100,1,Muy estable,Núcleo mayoritario (118 apellidos)
+Senado,Antioquia_Eje,1,2,0.707,37,63,100,1,Patrón con cautela,"AGUIRRE, SOTO"
+Senado,Antioquia_Eje,2,8,0.836,2,61,100,1,Estable,"BARCO, ECHEVERRI, GUTIERREZ, LEMOS, LIZCANO, SIERRA, YEPES, ZULUAGA"
+Senado,Antioquia_Eje,3,7,0.654,40,28,100,1,Patrón con cautela,"ECHEVERRY, MESA, NUNEZ, OSORIO, TRUJILLO, VELASQUEZ, ZAPATA"
+Senado,Antioquia_Eje,4,1,0.63,37,63,100,1,Patrón con cautela,RENDON
+Senado,Antioquia_Eje,5,2,0.643,48,50,100,1,Patrón con cautela,"BLANCO, SUAREZ"
+Senado,Antioquia_Eje,6,9,0.675,34,36,100,1,Patrón con cautela,"BEDOYA, DUQUE, ECHAVARRIA, GAVIRIA, HOYOS, PRIETO, QUINTERO, ROLDAN, VELEZ"
+Senado,Antioquia_Eje,7,3,0.785,28,71,100,1,Estable,"ARBELAEZ, LIZARAZO, LONDONO"
+Senado,Antioquia_Eje,8,109,0.992,0,100,100,1,Muy estable,Núcleo mayoritario (109 apellidos)
+Senado,Caribe,1,5,0.976,2,95,100,1,Muy estable,"ARAUJO, GNECCO, LOBO, PIMIENTO, VALERA"
+Senado,Caribe,2,9,0.945,1,97,100,1,Muy estable,"BESAILE, CASADO, ELIAS, ESPRIELLA, JATTIN, MANZUR, MORALES, NADER, PESTANA"
+Senado,Caribe,3,7,0.964,1,93,100,1,Muy estable,"ALFONSO, BLEL, GALVIS, MONTES, PUELLO, VILLADIEGO, ZUCCARDI"
+Senado,Caribe,4,2,0.776,26,74,100,1,Estable,"BALLESTEROS, DELUQUE"
+Senado,Caribe,5,4,0.822,17,76,100,1,Estable,"ACUNA, CHAR, HERRERA, MOTA"
+Senado,Caribe,6,8,0.873,2,85,100,1,Muy estable,"CASTILLO, FARELO, MALOOF, MAZENET, PINEDO, RAPAG, SAADE, VIVES"
+Senado,Caribe,7,3,0.846,18,82,100,1,Estable,"CASTANEDA, ESPINOSA, MERLANO"
+Senado,Caribe,8,103,0.991,0,100,100,1,Muy estable,Núcleo mayoritario (103 apellidos)
+Senado,Llanos,1,2,0.813,21,74,100,1,Estable,"CARDENAS, PRIETO"
+Senado,Llanos,2,1,0.657,38,62,100,1,Patrón con cautela,BARRERA
+Senado,Llanos,3,27,0.658,27,27,100,1,Patrón con cautela,Núcleo mayoritario (27 apellidos)
+Senado,Llanos,4,98,0.938,0,100,100,1,Muy estable,Núcleo mayoritario (98 apellidos)
+Senado,Llanos,5,10,0.814,4,57,100,1,Estable,"CHAVEZ, CRISTO, DURAN, GAVIRIA, LONDONO, MORA, PINTO, RAMIREZ, ROLDAN, SANCHEZ"
+Senado,Llanos,6,1,0.61,40,60,100,1,Patrón con cautela,MOTA
+Senado,Llanos,7,2,0.815,26,74,100,1,Estable,"HERNANDEZ, TORRES"
+Senado,Nacional,1,6,0.547,51,49,100,1,Débil,"ESPITIA, LONDONO, PEDRAZA, RAMIREZ, ROJAS, RUEDA"
+Senado,Nacional,2,148,0.947,0,100,100,1,Muy estable,Núcleo mayoritario (148 apellidos)
+Senado,Pacifico,1,109,0.96,0,100,100,1,Muy estable,Núcleo mayoritario (109 apellidos)
+Senado,Pacifico,2,3,0.902,14,85,100,1,Muy estable,"IRAGORRI, PINACUE, VELASCO"
+Senado,Pacifico,3,7,0.874,6,78,100,1,Muy estable,"ALBORNOZ, ALVAREZ, BENAVIDES, CUELLAR, ENRIQUEZ, PAREDES, ZAMBRANO"
+Senado,Pacifico,4,12,0.715,30,50,100,1,Patrón con cautela,"CHAVARRO, DUQUE, DURAN, ECHEVERRY, GAVIRIA, HOYOS, LEMOS, ROJAS, SUAREZ, TRUJILLO, YEPES, ZULUAGA"
+Senado,Pacifico,5,3,0.764,32,55,100,1,Estable,"GARCES, RIZZETTO, TORO"
+Senado,Pacifico,6,6,0.762,28,58,100,1,Estable,"BARRAGAN, DELGADO, MURGUEITIO, QUINTERO, RODRIGUEZ, VILLEGAS"
+Senado,Pacifico,7,1,0.643,40,60,100,1,Patrón con cautela,ORTEGA
+Territorial,amazonia,1,2,0.86,15,85,100,1,Muy estable,"CUENCA, ZAPATA"
+Territorial,amazonia,2,4,0.706,27,46,100,1,Patrón con cautela,"ARAQUE, BRICENO, CORREAL, MEDELLIN"
+Territorial,amazonia,3,2,0.765,30,70,100,1,Estable,"BENJUMEA, CAREBILLA"
+Territorial,amazonia,4,79,0.915,0,88,100,1,Muy estable,Núcleo mayoritario (79 apellidos)
+Territorial,amazonia,5,2,0.863,14,86,100,1,Muy estable,"CLAROS, GASCA"
+Territorial,amazonia,6,6,0.826,11,60,100,1,Estable,"ARDILA, AROCA, LASSO, MARROQUIN, PALACIOS, ROSERO"
+Territorial,amazonia,7,6,0.693,26,48,100,1,Patrón con cautela,"CICERI, DUCUARA, GUARNIZO, PERDOMO, URREGO, VALDES"
+Territorial,andina,1,304,0.962,0,100,100,1,Muy estable,Núcleo mayoritario (304 apellidos)
+Territorial,andina,2,2,0.669,43,57,100,1,Patrón con cautela,"SERPA, TAVERA"
+Territorial,andina,3,2,0.891,11,89,100,1,Muy estable,"MATIZ, PENALOSA"
+Territorial,andina,4,3,0.953,4,94,100,1,Muy estable,"ARDILA, INFANTE, REY"
+Territorial,andina,5,3,0.907,11,89,100,1,Muy estable,"GARCIAHERREROS, SALGAR, VILLAMIZAR"
+Territorial,andina,6,2,0.865,18,82,100,1,Muy estable,"PERILLA, ROZO"
+Territorial,andina,7,2,0.651,42,58,100,1,Patrón con cautela,"CHAVARRO, DUSSAN"
+Territorial,antioquia,1,3,0.876,14,86,100,1,Muy estable,"ECHEVERRI, JOZAME, ZAPATA"
+Territorial,antioquia,2,132,0.987,0,100,100,1,Muy estable,Núcleo mayoritario (132 apellidos)
+Territorial,antioquia,3,2,0.87,13,87,100,1,Muy estable,"BUILES, GAVIRIA"
+Territorial,caribe,1,252,0.965,0,100,100,1,Muy estable,Núcleo mayoritario (252 apellidos)
+Territorial,caribe,2,7,0.865,7,79,100,1,Muy estable,"BOLANO, CUELLO, GNECCO, MONSALVO, OVALLE, PIMIENTO, SANJUAN"
+Territorial,caribe,3,7,0.626,34,53,100,1,Patrón con cautela,"CABALLERO, COTES, ECHEVERRIA, FARELO, PINEDO, RAPAG, VIVES"
+Territorial,caribe,4,4,0.797,21,78,100,1,Estable,"NOGUERA, RODADO, SEGEBRE, VERANO"
+Territorial,caribe,5,3,0.618,55,43,100,1,Patrón con cautela,"ARANA, BLEL, RAAD"
+Territorial,caribe,6,7,0.708,27,61,100,1,Patrón con cautela,"BESAILE, BUELVAS, MANZUR, PIEDRAHITA, ROBAYO, TOUS, VILLADIEGO"
+Territorial,llanos,1,64,0.744,18,50,100,1,Patrón con cautela,Núcleo mayoritario (64 apellidos)
+Territorial,llanos,2,3,0.942,6,93,100,1,Muy estable,"JARA, VILLAMIL, ZULUAGA"
+Territorial,llanos,3,2,0.715,39,61,100,1,Patrón con cautela,"COLMENARES, GALLARDO"
+Territorial,llanos,4,18,0.901,6,89,100,1,Muy estable,"ARDILA, ATAYA, BASTOS, CARO, CEDENO, CELIS, GELVEZ, MARCHENA, MARTIN, NIEVES, OLIVARES, PIEDRAHITA, POSSO, QUENZA, RIANO, ROZO, SEGOVIA, SOCADAGUI"
+Territorial,llanos,5,2,0.67,40,60,100,1,Patrón con cautela,"ARCHILA, CRISTANCHO"
+Territorial,llanos,6,2,0.92,8,92,100,1,Muy estable,"BAQUERO, CONTENTO"
+Territorial,llanos,7,4,0.98,3,97,100,1,Muy estable,"ABRIL, MARINO, SANABRIA, SOSSA"
+Territorial,llanos,8,1,0.65,35,65,100,1,Patrón con cautela,BENITO
+Territorial,pacifico,1,6,0.733,38,61,100,1,Patrón con cautela,"BENAVIDES, ENRIQUEZ, PAREDES, ZAMBRANO, ZARAMA, ZUNIGA"
+Territorial,pacifico,2,2,0.81,29,71,100,1,Estable,"ALBORNOZ, ROSERO"
+Territorial,pacifico,3,170,0.967,0,100,100,1,Muy estable,Núcleo mayoritario (170 apellidos)
+Territorial,pacifico,4,18,0.779,28,62,100,1,Estable,"ARAUJO, BASTIDAS, BOLANOS, BURBANO, CAYCEDO, CERON, CHAMORRO, CUARAN, ERASO, ESTUPINAN, LAGOS, MONCAYO, OTERO, PANTOJA, PEREIRA, REALPE, REVELO, VELASCO"
+Territorial,pacifico,5,4,0.96,3,92,100,1,Muy estable,"ABADIA, HOLGUIN, ROLDAN, USECHE"
+Territorial,pacifico,6,4,0.919,13,87,100,1,Muy estable,"HINESTROZA, IBARGUEN, MOSQUERA, PALACIOS"
+Territorial,pacifico,7,4,0.99,1,99,100,1,Muy estable,"CHAUX, LARRAHONDO, NEGRET, TUNUBALA"

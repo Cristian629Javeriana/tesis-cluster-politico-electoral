@@ -1,0 +1,7 @@
+"region","titulo","n_apellidos","n_municipios_variables","n_comp_80_varianza","n_comp_paralelo","n_comp_usados","k_recomendado_auto","k_final","k_gap_1se","k_gap_global","k_nbclust","kmo","kmo_categoria","bartlett_p","calinski_harabasz","davies_bouldin","dunn","silueta_promedio","min_cluster","max_cluster","kw_hhi_p","kw_prop_p","interpretacion"
+"caribe","Región Caribe",280,197,42,7,7,6,6,1,8,8,0.861,"Bueno",0,92.8094,0.6698,0.0508,0.7382,3,252,0.478067,0.283238,"Cautela: Gap sugiere k = 1"
+"antioquia","Región Antioquia-Eje Cafetero",137,178,24,5,5,3,3,1,8,3,0.925,"Excelente",0,197.0069,0.3314,0.4706,0.824,2,132,0.968271,0.825417,"Cautela: clúster pequeño / posible outlier"
+"andina","Región Andina Centro",318,451,74,9,9,7,7,1,8,3,0.925,"Excelente",0,194.449,0.4791,0.2574,0.8429,2,304,0.97889,0.764507,"Cautela: clúster pequeño / posible outlier"
+"pacifico","Región Pacífico",208,178,28,5,5,7,7,1,8,6,0.655,"Mediocre",0,280.9996,0.5671,0.0317,0.61,2,170,0.255217,0.000311,"Cautela: clúster pequeño / posible outlier"
+"llanos","Región Llanos",96,59,14,4,4,8,8,8,8,3,0.898,"Bueno",0,268.6006,0.4242,0.1026,0.4649,1,64,0.894562,0.904067,"Cautela: clúster pequeño / posible outlier"
+"amazonia","Región Amazonía",101,59,16,5,5,7,7,1,8,2,0.5,"Inaceptable",0,100.157,0.4984,0.0734,0.615,2,79,0.856997,0.397955,"Cautela: KMO bajo"

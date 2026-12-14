@@ -1,0 +1,39 @@
+"region","titulo","cluster","tipo_cluster","n_apellidos_cluster","prop_votacion_promedio","prop_votacion_mediana","n_apellidos","n_municipios","n_dptos"
+"caribe","Región Caribe",1,"Núcleo interpretable",252,0.10439898188341,0.0411792915193807,252,197,8
+"caribe","Región Caribe",2,"Núcleo interpretable",7,0.378496016133111,0.39699604743083,7,41,3
+"caribe","Región Caribe",3,"Núcleo interpretable",7,0.204418760764446,0.0790916999400601,7,110,6
+"caribe","Región Caribe",4,"Núcleo interpretable",4,0.545042906255426,0.510576441102757,4,23,1
+"caribe","Región Caribe",5,"Núcleo interpretable",3,0.326304404281326,0.231182795698925,3,71,2
+"caribe","Región Caribe",6,"Núcleo interpretable",7,0.242126217371766,0.159335288367546,7,79,3
+"antioquia","Región Antioquia-Eje Cafetero",1,"Núcleo interpretable",3,0.10240862843187,0.0140845070422535,3,164,3
+"antioquia","Región Antioquia-Eje Cafetero",2,"Núcleo interpretable",132,0.0554899700131209,0.0120481927710843,132,178,4
+"antioquia","Región Antioquia-Eje Cafetero",3,"Atípico / posible outlier",2,0.469511664522135,0.495458490027466,2,152,2
+"andina","Región Andina Centro",1,"Núcleo interpretable",304,0.0841025586426068,0.0211407639979069,304,451,7
+"andina","Región Andina Centro",2,"Atípico / posible outlier",2,0.3547331791311,0.398693755816431,2,87,1
+"andina","Región Andina Centro",3,"Atípico / posible outlier",2,0.427152026735579,0.476108232584917,2,50,3
+"andina","Región Andina Centro",4,"Núcleo interpretable",3,0.360742938123073,0.369061809628252,3,201,2
+"andina","Región Andina Centro",5,"Núcleo interpretable",3,0.23259761701471,0.107252670894632,3,127,2
+"andina","Región Andina Centro",6,"Atípico / posible outlier",2,0.245072566011995,0.103073286052009,2,239,2
+"andina","Región Andina Centro",7,"Atípico / posible outlier",2,0.297492695351373,0.267670915411356,2,40,3
+"pacifico","Región Pacífico",1,"Núcleo interpretable",6,0.167277565608,0.103171709806781,6,69,4
+"pacifico","Región Pacífico",2,"Atípico / posible outlier",2,0.555124124240477,0.578207381370826,2,63,2
+"pacifico","Región Pacífico",3,"Núcleo interpretable",170,0.092419633644887,0.0180971370393107,170,177,4
+"pacifico","Región Pacífico",4,"Núcleo interpretable",18,0.0781213922611967,0.0300971985951519,18,107,3
+"pacifico","Región Pacífico",5,"Núcleo interpretable",4,0.572502863326063,0.594540345242874,4,42,1
+"pacifico","Región Pacífico",6,"Núcleo interpretable",4,0.20563938202993,0.109280835676979,4,137,4
+"pacifico","Región Pacífico",7,"Núcleo interpretable",4,0.432938096676539,0.470353006067292,4,84,2
+"llanos","Región Llanos",1,"Núcleo interpretable",64,0.105936822137944,0.020442930153322,64,59,4
+"llanos","Región Llanos",2,"Núcleo interpretable",3,0.462119646248672,0.44756648335365,3,29,1
+"llanos","Región Llanos",3,"Atípico / posible outlier",2,0.461277753334864,0.458688552265069,2,7,1
+"llanos","Región Llanos",4,"Núcleo interpretable",18,0.169967772039687,0.0449175703076787,18,9,2
+"llanos","Región Llanos",5,"Atípico / posible outlier",2,0.179358950782685,0.136856861911343,2,19,1
+"llanos","Región Llanos",6,"Atípico / posible outlier",2,0.172659874358309,0.0921259536157075,2,29,1
+"llanos","Región Llanos",7,"Núcleo interpretable",4,0.323236357545577,0.335119275417783,4,48,2
+"llanos","Región Llanos",8,"Atípico / posible outlier",1,0.385649482894953,0.333161112546284,1,4,1
+"amazonia","Región Amazonía",1,"Atípico / posible outlier",2,0.201500309846321,0.0883190883190883,2,23,3
+"amazonia","Región Amazonía",2,"Núcleo interpretable",4,0.0978433117712009,0.0533333333333333,4,6,1
+"amazonia","Región Amazonía",3,"Atípico / posible outlier",2,0.29362688338761,0.323943661971831,2,17,2
+"amazonia","Región Amazonía",4,"Núcleo interpretable",79,0.086076299685679,0.0142942278222374,79,57,6
+"amazonia","Región Amazonía",5,"Atípico / posible outlier",2,0.469307938461462,0.472416685678534,2,16,1
+"amazonia","Región Amazonía",6,"Núcleo interpretable",6,0.257646091986075,0.248570849353663,6,20,3
+"amazonia","Región Amazonía",7,"Núcleo interpretable",6,0.131998444316669,0.0896860986547085,6,16,1

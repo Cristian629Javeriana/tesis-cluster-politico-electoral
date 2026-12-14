@@ -1,0 +1,8 @@
+"modelo","titulo","n_apellidos","n_municipios_variables","n_comp_80_varianza","n_comp_paralelo","n_comp_usados","k_recomendado_auto","k_final","k_gap_1se","k_gap_global","k_nbclust","kmo","kmo_categoria","bartlett_p","calinski_harabasz","davies_bouldin","dunn","silueta_promedio","min_cluster","max_cluster","kw_prop_p","kw_municipios_p","kw_hhi_p","interpretacion"
+"Nacional","Senado — Total nacional",154,1121,44,25,25,2,2,1,8,2,0.992,"Excelente",1,14.4121,1.1522,0.3835,0.3797,6,148,0.003368,0.050376,0.104127,"Cautela: Gap sugiere k = 1"
+"Caribe","Senado — Región Caribe",141,197,11,10,10,8,8,8,8,7,0.843,"Bueno",0,82.1537,0.6835,0.1174,0.7835,2,103,0,0.005751,0.026073,"Cautela: clúster pequeño / posible outlier"
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",141,178,12,12,12,8,8,8,8,7,0.836,"Bueno",0,54.3746,0.9798,0.2294,0.756,1,109,0,0.000002,0.338589,"Cautela: clúster pequeño / posible outlier"
+"Andina_Centro","Senado — Región Andina Centro",154,451,17,15,15,7,7,8,8,7,0.976,"Excelente",0,51.5758,0.9186,0.1167,0.6867,2,118,0,0.000236,0.128367,"Cautela: clúster pequeño / posible outlier"
+"Pacifico","Senado — Región Pacífico",141,178,10,8,8,7,7,8,8,4,0.823,"Bueno",0,92.7352,0.8201,0.0527,0.6426,1,109,0,0.000009,0.00993,"Cautela: clúster pequeño / posible outlier"
+"Llanos","Senado — Región Llanos",141,59,2,3,3,7,7,5,8,3,0.915,"Excelente",0,1070.0473,0.4329,0.0212,0.5966,1,98,0,0.000001,0.00284,"Cautela: clúster pequeño / posible outlier"
+"Amazonia","Senado — Región Amazonía",141,58,20,6,6,5,5,1,8,3,0.56,"Inaceptable",0,55.0051,0.8519,0.1682,0.5595,1,116,0,0.000307,0.078557,"Cautela: KMO bajo"

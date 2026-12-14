@@ -1,0 +1,50 @@
+"modelo","titulo","k","wss","calinski_harabasz","davies_bouldin","dunn","silueta_promedio","min_cluster","max_cluster","n_clusters_pequenos","jaccard_min_fuera_nucleo","n_clusters_inestables","admisible_estabilidad"
+"Nacional","Senado — Total nacional",2,106138.441829654,14.4121,1.1522,0.3835,0.3797,6,148,0,0.547,1,FALSE
+"Nacional","Senado — Total nacional",3,98037.0532298262,13.9892,1.1321,0.2042,0.205,6,139,0,0.456,1,FALSE
+"Nacional","Senado — Total nacional",4,90762.2123161084,14.0146,1.638,0.1303,0.1789,6,115,0,0.518,2,FALSE
+"Nacional","Senado — Total nacional",5,83579.7516686,14.5392,1.5338,0.1362,0.2573,6,120,0,0.484,2,FALSE
+"Nacional","Senado — Total nacional",6,76278.6845342036,15.4923,1.5061,0.128,0.2038,6,100,0,0.496,1,FALSE
+"Nacional","Senado — Total nacional",7,71700.5913966261,15.2061,1.518,0.128,0.2243,6,89,0,0.353,2,FALSE
+"Nacional","Senado — Total nacional",8,66433.9086987183,15.6249,1.5137,0.1303,0.2295,6,86,0,0.428,2,FALSE
+"Caribe","Senado — Región Caribe",2,17950.5298547866,28.8188,1.1549,0.2597,0.6357,10,131,0,0.651,0,TRUE
+"Caribe","Senado — Región Caribe",3,15122.6683425156,29.8835,1.0456,0.1516,0.5955,10,121,0,0.407,1,FALSE
+"Caribe","Senado — Región Caribe",4,12157.6792040254,35.7384,1.0114,0.1727,0.6645,7,114,0,0.613,0,TRUE
+"Caribe","Senado — Región Caribe",5,9623.34008123005,42.5696,1.238,0.1623,0.7071,7,102,0,0.561,1,FALSE
+"Caribe","Senado — Región Caribe",6,7518.28111915563,50.8302,1.0867,0.1056,0.7331,3,103,0,0.678,0,TRUE
+"Caribe","Senado — Región Caribe",7,5433.85894226452,66.7401,0.7154,0.1174,0.7578,3,105,0,0.756,0,TRUE
+"Caribe","Senado — Región Caribe",8,4070.7531144299,82.1537,0.6835,0.1174,0.7835,2,103,1,0.776,0,TRUE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",2,13780.2966491754,64.8472,1.1583,0.216,0.7001,21,120,0,0.98,0,TRUE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",3,11381.3842483157,53.5187,1.1238,0.2178,0.7076,8,114,0,0.547,1,FALSE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",4,9613.62093969154,50.331,0.9233,0.2554,0.7122,1,114,1,0.69,0,TRUE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",5,8171.75585469981,50.0837,0.9994,0.1895,0.7323,1,109,1,0.557,1,FALSE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",6,7042.94595664998,50.4743,0.8688,0.21,0.7457,1,109,2,0.606,0,TRUE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",7,5948.55390917167,53.5403,1.0458,0.2294,0.7545,1,109,2,0.68,0,TRUE
+"Antioquia_Eje","Senado — Antioquia-Eje Cafetero",8,5233.07004690787,54.3746,0.9798,0.2294,0.756,1,109,3,0.63,0,TRUE
+"Andina_Centro","Senado — Región Andina Centro",2,43887.9370841186,33.5037,0.9018,0.393,0.6889,6,148,0,0.62,0,TRUE
+"Andina_Centro","Senado — Región Andina Centro",3,36116.505593163,36.4684,0.8561,0.0839,0.6253,6,139,0,0.692,0,TRUE
+"Andina_Centro","Senado — Región Andina Centro",4,29674.6226909869,40.2483,1.0514,0.0938,0.6556,6,131,0,0.625,0,TRUE
+"Andina_Centro","Senado — Región Andina Centro",5,24861.2099075248,43.0024,1.1501,0.0994,0.6802,5,126,0,0.571,1,FALSE
+"Andina_Centro","Senado — Región Andina Centro",6,20861.7788146923,46.3967,0.9178,0.1167,0.694,2,126,1,0.605,0,TRUE
+"Andina_Centro","Senado — Región Andina Centro",7,17249.3918907272,51.5758,0.9186,0.1167,0.6867,2,118,1,0.745,0,TRUE
+"Andina_Centro","Senado — Región Andina Centro",8,15398.5479116183,51.6915,0.8276,0.1259,0.6888,1,118,2,0.537,1,FALSE
+"Pacifico","Senado — Región Pacífico",2,12997.1079392045,65.1473,0.4855,0.1702,0.7704,6,135,0,0.747,0,TRUE
+"Pacifico","Senado — Región Pacífico",3,9102.37637773936,75.7005,1.1338,0.137,0.7629,7,122,0,0.681,0,TRUE
+"Pacifico","Senado — Región Pacífico",4,6111.10547038474,96.9779,0.8192,0.1812,0.771,4,122,0,0.874,0,TRUE
+"Pacifico","Senado — Región Pacífico",5,5209.80571665078,90.5756,0.7053,0.239,0.7725,1,122,1,0.595,1,FALSE
+"Pacifico","Senado — Región Pacífico",6,4442.8765270485,89.0046,0.7493,0.0479,0.6321,1,110,1,0.56,1,FALSE
+"Pacifico","Senado — Región Pacífico",7,3704.86741395992,92.7352,0.8201,0.0527,0.6426,1,109,1,0.643,0,TRUE
+"Pacifico","Senado — Región Pacífico",8,3341.27195859372,89.5469,0.8263,0.0574,0.6401,1,103,1,0.328,1,FALSE
+"Llanos","Senado — Región Llanos",2,3308.3740230637,162.4436,0.1735,0.8177,0.9386,2,139,1,0.67,0,TRUE
+"Llanos","Senado — Región Llanos",3,801.260402305469,548.8474,0.3849,0.8243,0.9363,2,136,1,0.9,0,TRUE
+"Llanos","Senado — Región Llanos",4,590.785354849722,508.9277,0.422,0.0172,0.7613,2,125,1,0.772,0,TRUE
+"Llanos","Senado — Región Llanos",5,210.414218474326,1125.3369,0.3068,0.0447,0.7451,1,121,3,0.455,1,FALSE
+"Llanos","Senado — Región Llanos",6,527.13112854588,340.4946,0.5873,0.01,0.5939,1,98,2,0.347,1,FALSE
+"Llanos","Senado — Región Llanos",7,146.684902961564,1070.0473,0.4329,0.0212,0.5966,1,98,4,0.61,0,TRUE
+"Llanos","Senado — Región Llanos",8,128.714045309355,1040.0916,0.4754,0.0212,0.5657,1,92,4,0.587,1,FALSE
+"Amazonia","Senado — Región Amazonía",2,3020.55135879412,46.889,0.7705,0.1553,0.6814,6,135,0,0.625,0,TRUE
+"Amazonia","Senado — Región Amazonía",3,2220.93079531978,56.4987,0.7274,0.1394,0.667,6,129,0,0.786,0,TRUE
+"Amazonia","Senado — Región Amazonía",4,1793.46676518351,57.1897,1.0558,0.1292,0.5876,6,117,0,0.515,1,FALSE
+"Amazonia","Senado — Región Amazonía",5,1543.08213936061,55.0051,0.8519,0.1682,0.5595,1,116,1,0.71,0,TRUE
+"Amazonia","Senado — Región Amazonía",6,1351.22227065492,53.7164,0.7922,0.1141,0.5448,1,112,1,0.397,1,FALSE
+"Amazonia","Senado — Región Amazonía",7,1191.159437632,53.4038,0.925,0.0804,0.4657,1,96,2,0.498,2,FALSE
+"Amazonia","Senado — Región Amazonía",8,1071.17654751206,52.6502,0.8392,0.083,0.4537,1,94,2,0.363,3,FALSE

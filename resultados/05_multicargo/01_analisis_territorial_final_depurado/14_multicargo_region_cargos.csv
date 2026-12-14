@@ -1,0 +1,56 @@
+"region","cargos","n","pct_region"
+"amazonia","alcaldia + asamblea",46,45.5
+"amazonia","alcaldia + asamblea + camara",36,35.6
+"amazonia","alcaldia + asamblea + camara + gobernacion",12,11.9
+"amazonia","alcaldia + asamblea + gobernacion",2,2
+"amazonia","asamblea + gobernacion",2,2
+"amazonia","alcaldia + camara",1,1
+"amazonia","asamblea + camara",1,1
+"amazonia","camara + gobernacion",1,1
+"andina_centro","alcaldia + asamblea",143,45
+"andina_centro","alcaldia + asamblea + camara",122,38.4
+"andina_centro","alcaldia + asamblea + camara + gobernacion",24,7.5
+"andina_centro","alcaldia + camara",14,4.4
+"andina_centro","asamblea + camara",7,2.2
+"andina_centro","alcaldia + asamblea + gobernacion",3,0.9
+"andina_centro","alcaldia + gobernacion",2,0.6
+"andina_centro","asamblea + camara + gobernacion",2,0.6
+"andina_centro","alcaldia + camara + gobernacion",1,0.3
+"antioquia_eje_cafetero","alcaldia + asamblea + camara",59,43.1
+"antioquia_eje_cafetero","alcaldia + asamblea",53,38.7
+"antioquia_eje_cafetero","alcaldia + asamblea + camara + gobernacion",12,8.8
+"antioquia_eje_cafetero","alcaldia + camara",6,4.4
+"antioquia_eje_cafetero","asamblea + camara",4,2.9
+"antioquia_eje_cafetero","alcaldia + asamblea + gobernacion",1,0.7
+"antioquia_eje_cafetero","alcaldia + camara + gobernacion",1,0.7
+"antioquia_eje_cafetero","asamblea + camara + gobernacion",1,0.7
+"caribe","alcaldia + asamblea",114,40.7
+"caribe","alcaldia + asamblea + camara",85,30.4
+"caribe","alcaldia + camara",21,7.5
+"caribe","alcaldia + asamblea + camara + gobernacion",20,7.1
+"caribe","asamblea + camara",20,7.1
+"caribe","alcaldia + asamblea + gobernacion",5,1.8
+"caribe","asamblea + gobernacion",5,1.8
+"caribe","asamblea + camara + gobernacion",4,1.4
+"caribe","camara + gobernacion",3,1.1
+"caribe","alcaldia + camara + gobernacion",2,0.7
+"caribe","alcaldia + gobernacion",1,0.4
+"llanos","alcaldia + asamblea",38,39.6
+"llanos","alcaldia + asamblea + camara",37,38.5
+"llanos","alcaldia + asamblea + camara + gobernacion",12,12.5
+"llanos","alcaldia + camara",3,3.1
+"llanos","alcaldia + asamblea + gobernacion",2,2.1
+"llanos","asamblea + camara",2,2.1
+"llanos","alcaldia + gobernacion",1,1
+"llanos","asamblea + gobernacion",1,1
+"pacifico","alcaldia + asamblea",85,40.9
+"pacifico","alcaldia + asamblea + camara",80,38.5
+"pacifico","alcaldia + asamblea + camara + gobernacion",13,6.2
+"pacifico","alcaldia + camara",12,5.8
+"pacifico","alcaldia + asamblea + gobernacion",5,2.4
+"pacifico","alcaldia + gobernacion",3,1.4
+"pacifico","asamblea + camara",3,1.4
+"pacifico","asamblea + camara + gobernacion",3,1.4
+"pacifico","alcaldia + camara + gobernacion",2,1
+"pacifico","asamblea + gobernacion",1,0.5
+"pacifico","camara + gobernacion",1,0.5

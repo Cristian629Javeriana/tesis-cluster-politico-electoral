@@ -1,0 +1,21 @@
+"region","periodo","n_registros","n_apellidos"
+"amazonia","Post-Constitución 1991 (1991-2002)",33,19
+"amazonia","Consolidación (2003-2014)",460,54
+"amazonia","Período reciente (2015-2023)",521,59
+"andina_centro","Post-Constitución 1991 (1991-2002)",647,180
+"andina_centro","Consolidación (2003-2014)",9009,194
+"andina_centro","Período reciente (2015-2023)",6435,205
+"antioquia_eje_cafetero","Post-Constitución 1991 (1991-2002)",421,74
+"antioquia_eje_cafetero","Consolidación (2003-2014)",6511,90
+"antioquia_eje_cafetero","Período reciente (2015-2023)",4920,83
+"caribe","Frente Nacional (1958-1974)",1,1
+"caribe","Transición (1975-1990)",4,2
+"caribe","Post-Constitución 1991 (1991-2002)",481,108
+"caribe","Consolidación (2003-2014)",4061,180
+"caribe","Período reciente (2015-2023)",3615,169
+"llanos","Post-Constitución 1991 (1991-2002)",118,33
+"llanos","Consolidación (2003-2014)",583,51
+"llanos","Período reciente (2015-2023)",397,48
+"pacifico","Post-Constitución 1991 (1991-2002)",531,96
+"pacifico","Consolidación (2003-2014)",3496,136
+"pacifico","Período reciente (2015-2023)",3022,114

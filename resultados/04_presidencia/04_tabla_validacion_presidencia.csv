@@ -1,0 +1,8 @@
+"modelo","titulo","n_apellidos","n_municipios_variables","n_comp_80_varianza","n_comp_paralelo","n_comp_usados","k_recomendado_auto","k_final","k_gap_1se","k_gap_global","k_nbclust","kmo","kmo_categoria","bartlett_p","calinski_harabasz","davies_bouldin","dunn","silueta_promedio","min_cluster","max_cluster","kw_prop_p","kw_municipios_p","kw_dptos_p","interpretacion"
+"Nacional","Presidencia — Total nacional",53,1121,2,4,4,5,5,5,8,2,1,"Excelente",1,110.3212,0.6608,0.2104,0.6811,3,32,0,0.000909,0.854856,"Fuerte: diferencias sustantivas"
+"Caribe","Presidencia — Región Caribe",51,197,2,2,2,8,8,2,8,3,0.997,"Excelente",1,249.5276,0.4542,0.0562,0.6183,1,24,0,0.000488,NA,"Cautela: clúster pequeño / posible outlier"
+"Antioquia_Eje","Presidencia — Antioquia-Eje Cafetero",53,178,1,2,2,7,7,4,8,3,0.996,"Excelente",1,279.142,0.5713,0.1963,0.6944,2,30,0,0.038053,NA,"Cautela: clúster pequeño / posible outlier"
+"Andina_Centro","Presidencia — Región Andina Centro",53,451,2,2,2,5,5,4,8,7,0.999,"Excelente",1,213.7505,0.525,0.2824,0.7464,4,33,0,0.014969,NA,"Fuerte: diferencias sustantivas"
+"Pacifico","Presidencia — Región Pacífico",52,178,2,3,3,7,7,7,7,8,0.995,"Excelente",1,131.7729,0.5877,0.1403,0.6622,1,27,0,0.021106,NA,"Cautela: clúster pequeño / posible outlier"
+"Llanos","Presidencia — Región Llanos",51,59,2,3,3,5,5,5,7,2,0.837,"Bueno",0,131.4854,0.6694,0.3129,0.688,4,31,0,0.017429,NA,"Fuerte: diferencias sustantivas"
+"Amazonia","Presidencia — Región Amazonía",50,58,3,2,2,7,7,2,8,3,0.761,"Aceptable",0,221.9697,0.5028,0.0406,0.6383,2,23,0,0.019012,0.978154,"Cautela: clúster pequeño / posible outlier"

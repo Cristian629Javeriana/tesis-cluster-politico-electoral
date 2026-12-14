@@ -1,0 +1,15 @@
+﻿orden,columna
+1,id_electoral
+2,tipo_eleccion
+3,fecha_eleccion
+4,cod_dpto
+5,nom_dpto
+6,cod_mpio
+7,nom_mpio
+8,codigo_partido
+9,primer_apellido
+10,segundo_apellido
+11,nombres
+12,votos
+13,curules
+14,tipo_cargo

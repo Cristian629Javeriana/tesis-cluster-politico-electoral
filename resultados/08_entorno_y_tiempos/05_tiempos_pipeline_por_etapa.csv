@@ -1,0 +1,8 @@
+﻿fuente,corrida,etapa,n_scripts,minutos
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,01_import_data,4,0.7
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,02_prepare_data,10,18.3
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,03_model,5,12.8
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,04_analysis,15,6.3
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,05_descriptive,5,18.1
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,06_main,1,0
+06_main/02_pipeline_robustez,2026-12-14T10:40:17Z,TOTAL,40,56.2
